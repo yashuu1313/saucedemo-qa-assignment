@@ -6,7 +6,6 @@ Manual and automated testing of https://www.saucedemo.com/ (Swag Labs), covering
 ## Repository contents
 - `docs/` - Test plan, test cases (24 total) and bug report in one PDF
 - `screenshots/` - Bug evidence, named by Bug ID (for example BUG01-a)
-- `tests/` - Selenium automated tests (login, add to cart and checkout, locked-out user)
 
 ## Test environment
 - Browser: Mozilla Firefox
